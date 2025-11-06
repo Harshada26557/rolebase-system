@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368956348663",
+    "project_id": "dailytask3-rolebase-system",
+    "storage_bucket": "dailytask3-rolebase-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368956348663:android:af5914cd68b46cab041bf2",
+        "android_client_info": {
+          "package_name": "com.example.dailytask3_rolebase_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKpmkx-y3WPWEuQiV14Pb7jW4Fq4bwoKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

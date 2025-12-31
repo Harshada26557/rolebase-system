@@ -36,7 +36,6 @@ public class admin_page extends AppCompatActivity {
         Button addBtn, updateBtn, deleteBtn, viewBtn;
         CardView tasksContainer;
 
-        // Shared task list (static so other activities can access)
         public static List<Task> taskList = new ArrayList<>();
 
         @Override
